@@ -57,5 +57,5 @@ Ensure your build output folder is <code>dist/</code>.
 <h2>👩‍💻 Author</h2>
 <p>
 Created by <strong>Yulya Kosheleva</strong><br>
-Demo: [meal-planner-web.netlify.app](https://meal-planner-web.netlify.app/)
+Demo: https://meal-planner-web.netlify.app/
 </p>
